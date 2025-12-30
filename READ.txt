@@ -1,0 +1,8 @@
+deploy local host
+
+npm run dev
+
+
+deploy local wifi
+
+npm run dev -- --host

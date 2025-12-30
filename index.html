@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>BOIDS</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <script type="module" src="./main.js"></script>
+    <div id="control">
+      <label for="seperation">Separation:</label>
+      <input type="range" class="slider" id="seperation" min="0" max="10" step="0.1">
+    
+      <label for="cohesion">Cohesion:</label>
+      <input type="range" class="slider" id="cohesion" min="0" max="10" step="0.1">
+    
+      <label for="alignment">Alignment:</label>
+      <input type="range" class="slider" id="alignment" min="0" max="1" step="0.01">
+    
+      <label for="vision">Vision:</label>
+      <input type="range" class="slider" id="vision" min="0" max="100" step="1">
+    
+      <label for="population">Population:</label>
+      
+      <input class="textfield" type="text" id="population" value="1000">
+    
+      <button class="button" id="reset">RESET</button>
+    </div>    
+  </body>
+</html>

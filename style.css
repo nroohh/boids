@@ -1,0 +1,139 @@
+:root {
+    --contrast-color: #ffffff; 
+    --accent-color: #3afb0a;
+    --background-color: #040404;
+}
+
+* {
+    font-family: Times, 'Times New Roman', serif;
+}
+
+body { 
+    margin: 0; 
+    overflow: hidden;
+}
+
+canvas { 
+    position: absolute; 
+    z-index: 0
+}
+#control {
+    position: absolute;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    max-width: 400px;
+    padding: 1rem;
+    font-family: sans-serif;
+    z-index: 1;
+  }
+  
+  #control label,
+  #control input,
+  #control button {
+    font-size: 1rem;
+  }
+  
+  .textfield {
+    width: 100%;
+    padding: 0.25rem;
+    box-sizing: border-box;
+  }
+  
+  .slider {
+    width: 100%;
+  }
+  
+  .button {
+    grid-column: span 2;
+    padding: 0.5rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+
+/*CUSTOM*/
+
+.slider {
+    -webkit-appearance: none;
+    background: var(--contrast-color);
+    border-radius: 5px;
+    outline: none;
+}
+
+.slider::-webkit-slider-runnable-track {
+    height: 8px;
+    background: var(--contrast-color);
+}
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background: var(--background-color);
+    border: 2px solid var(--accent-color);
+    cursor: pointer;
+    margin-top: -4px; /* align thumb with track */
+}
+
+/* Firefox */
+.slider::-moz-range-track {
+    height: 8px;
+    background: var(--accent-color);
+    border-radius: 5px;
+}
+
+.slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: var(--contrast-color);
+    border: 2px solid var(--accent-color);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.button {
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+    padding: 4px 4px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.button:hover {
+    background-color: var(--accent-color);
+}
+  
+
+.button:active {
+    transform: scale(0.96);
+}
+  
+.textfield {
+    width: 100%;
+    border: 2px solid var(--contrast-color);
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    background-color: var(--contrast-color);
+}
+  
+.textfield:focus {
+    border-color: var(--accent-color);
+}
+
+label {
+    color: var(--contrast-color);
+    padding: 0;
+    margin: 0;
+}
+
+.hide-cursor {
+    cursor: none;
+}
+  
